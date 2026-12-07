@@ -6,6 +6,18 @@
       <description>Last 10 notes on PB Teach</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>(Let&#039;s Put Our) Tokens on the Table</title>
+    <link>https://peterbrinson.github.io/teach/TOTT/</link>
+    <guid>https://peterbrinson.github.io/teach/TOTT/</guid>
+    <description><![CDATA[ (Let’s Put Our) Tokens on the Table A Seminar Series About AI and Games Do you feel behind, confused, or anxious about AI today, and you want to discuss? Do you wonder if there is more you can do with AI than engineering/game (engine) development? You hesitate to tell your professors about your AI u... ]]></description>
+    <pubDate>Mon, 07 Dec 2026 17:25:19 GMT</pubDate>
+  </item><item>
+    <title>Seminar 3 - Tokyo University of the Arts Does AI</title>
+    <link>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</link>
+    <guid>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</guid>
+    <description><![CDATA[ Monday, December 8, 3pm. SCI 108. Part of Tokens on the Table. ]]></description>
+    <pubDate>Mon, 07 Dec 2026 17:24:27 GMT</pubDate>
+  </item><item>
     <title>CTIN 534</title>
     <link>https://peterbrinson.github.io/teach/534/</link>
     <guid>https://peterbrinson.github.io/teach/534/</guid>
@@ -52,18 +64,6 @@
     <link>https://peterbrinson.github.io/teach/389/Concepts/Lost-Woods-as-Guided-Experience</link>
     <guid>https://peterbrinson.github.io/teach/389/Concepts/Lost-Woods-as-Guided-Experience</guid>
     <description><![CDATA[ The “Lost Woods” pattern: a maze space that feels disorienting but tells the player what to pay attention to — and that attention guides them through. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
-  </item><item>
-    <title>Explore-Exploit</title>
-    <link>https://peterbrinson.github.io/teach/389/Concepts/Explore-Exploit</link>
-    <guid>https://peterbrinson.github.io/teach/389/Concepts/Explore-Exploit</guid>
-    <description><![CDATA[ From Algorithms to Live By (Brian Christian &amp; Tom Griffiths), Chapter 2. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
-  </item><item>
-    <title>Defining Paths and Sightlines</title>
-    <link>https://peterbrinson.github.io/teach/389/Concepts/Defining-Paths-and-Sightlines</link>
-    <guid>https://peterbrinson.github.io/teach/389/Concepts/Defining-Paths-and-Sightlines</guid>
-    <description><![CDATA[ A level isn’t just a space — it’s a set of paths through the space, with focal points, sightlines, and bottlenecks shaping how the player moves. ]]></description>
     <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
   </item>
     </channel>
