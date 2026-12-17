@@ -6,6 +6,12 @@
       <description>Last 10 notes on PB Teach</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Bounded Worlds: The Playable and the Imagined</title>
+    <link>https://peterbrinson.github.io/teach/PBOH/Design/Worldbuilding/</link>
+    <guid>https://peterbrinson.github.io/teach/PBOH/Design/Worldbuilding/</guid>
+    <description><![CDATA[ 1. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:51:05 GMT</pubDate>
+  </item><item>
     <title>Seminar 3 - Tokyo University of the Arts Does AI</title>
     <link>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</link>
     <guid>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</guid>
@@ -58,12 +64,6 @@
     <link>https://peterbrinson.github.io/teach/389/Concepts/Player-Attention</link>
     <guid>https://peterbrinson.github.io/teach/389/Concepts/Player-Attention</guid>
     <description><![CDATA[ How do you get the player to look at a particular thing? A viewer’s eye is drawn to: Movement The brightest object The most saturated color The most contrast An actor’s eyes Center of frame Players also pay special attention to threats and interactables. ]]></description>
-    <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
-  </item><item>
-    <title>Lost Woods as Guided Experience</title>
-    <link>https://peterbrinson.github.io/teach/389/Concepts/Lost-Woods-as-Guided-Experience</link>
-    <guid>https://peterbrinson.github.io/teach/389/Concepts/Lost-Woods-as-Guided-Experience</guid>
-    <description><![CDATA[ The “Lost Woods” pattern: a maze space that feels disorienting but tells the player what to pay attention to — and that attention guides them through. ]]></description>
     <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
   </item>
     </channel>
