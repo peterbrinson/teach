@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>PB Teach</title>
+      <link>https://peterbrinson.github.io/teach</link>
+      <description>Last 10 notes on PB Teach</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Peter Brinson — Teaching</title>
+    <link>https://peterbrinson.github.io/teach/</link>
+    <guid>https://peterbrinson.github.io/teach/</guid>
+    <description><![CDATA[ Course materials and talks. Personal site: peterbrinson.com. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 01:33:22 GMT</pubDate>
+  </item><item>
+    <title>Geidai × USC</title>
+    <link>https://peterbrinson.github.io/teach/geidai/public/</link>
+    <guid>https://peterbrinson.github.io/teach/geidai/public/</guid>
+    <description><![CDATA[ Game collaborations between Tokyo University of the Arts (Geidai) and the University of Southern California. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 01:33:22 GMT</pubDate>
+  </item><item>
+    <title>Tutorials - Unreal</title>
+    <link>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/</link>
+    <guid>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/</guid>
+    <description><![CDATA[ by Aaron Cheney, Yibei He, and Zhixuan Xiao 100 - Discovery and Encounter The player explores a responsive world. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:52:54 GMT</pubDate>
+  </item><item>
+    <title>200 - The Player Character</title>
+    <link>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/200---The-Player-Character/</link>
+    <guid>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/200---The-Player-Character/</guid>
+    <description><![CDATA[ Building the basic vocabulary of character — pawn possession and animation. UE Tutorial 201 - Pawn Possession UE Tutorial 202 - MetaHuman Animations . ]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:52:54 GMT</pubDate>
+  </item><item>
+    <title>UE Tutorial 201 - Pawn Possession</title>
+    <link>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/200---The-Player-Character/UE-Tutorial-201---Pawn-Possession</link>
+    <guid>https://peterbrinson.github.io/teach/PBOH/Development/Tutorials---Unreal/200---The-Player-Character/UE-Tutorial-201---Pawn-Possession</guid>
+    <description><![CDATA[ By Aaron Cheney and George Zou 0. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:52:54 GMT</pubDate>
+  </item><item>
+    <title>Bounded Worlds: The Playable and the Imagined</title>
+    <link>https://peterbrinson.github.io/teach/PBOH/Design/Worldbuilding/</link>
+    <guid>https://peterbrinson.github.io/teach/PBOH/Design/Worldbuilding/</guid>
+    <description><![CDATA[ 1. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:51:05 GMT</pubDate>
+  </item><item>
+    <title>Seminar 3 - Tokyo University of the Arts Does AI</title>
+    <link>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</link>
+    <guid>https://peterbrinson.github.io/teach/TOTT/Seminars/TotT-Seminar-3---Tokyo-University-of-the-Arts-Does-AI</guid>
+    <description><![CDATA[ Tuesday, December 8, 3pm. SCI 108. Part of Tokens on the Table. ]]></description>
+    <pubDate>Mon, 07 Dec 2026 18:06:51 GMT</pubDate>
+  </item><item>
+    <title>(Let&#039;s Put Our) Tokens on the Table</title>
+    <link>https://peterbrinson.github.io/teach/TOTT/</link>
+    <guid>https://peterbrinson.github.io/teach/TOTT/</guid>
+    <description><![CDATA[ (Let’s Put Our) Tokens on the Table A Seminar Series About AI and Games Do you feel behind, confused, or anxious about AI today, and you want to discuss? Do you wonder if there is more you can do with AI than engineering/game (engine) development? You hesitate to tell your professors about your AI u... ]]></description>
+    <pubDate>Mon, 07 Dec 2026 17:25:19 GMT</pubDate>
+  </item><item>
+    <title>CTIN 534</title>
+    <link>https://peterbrinson.github.io/teach/534/</link>
+    <guid>https://peterbrinson.github.io/teach/534/</guid>
+    <description><![CDATA[ Units: 4 Fall 2026 Breakfast Section: Tue, Thu, 10:00 am–12:20 pm Lunch Section: Tue, Thu, 1:00–3:20 pm Go To Schedule Instructor: Peter Brinson Student Assistant: Yinuo Chen Student Assistant: George Zou Course Description Is Life A Story or a Game? We will study and practice how narrative video ga... ]]></description>
+    <pubDate>Thu, 03 Dec 2026 17:52:30 GMT</pubDate>
+  </item><item>
+    <title>Week 2.2 - The Science of Storytelling</title>
+    <link>https://peterbrinson.github.io/teach/534/Lectures/Week-2.2---The-Science-of-Storytelling</link>
+    <guid>https://peterbrinson.github.io/teach/534/Lectures/Week-2.2---The-Science-of-Storytelling</guid>
+    <description><![CDATA[ The Science of Storytelling by Will Storr Partial Knowledge Partial Knowledge Invites Engaging Questions 1.2 In addition to unexpected change, storytellers excite human’s thirst for knowledge by creating worlds but stopping short of telling the readers everything about them. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 20:31:46 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
